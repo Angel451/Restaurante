@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON GASTRO | Menú Degustación</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">NEON<span>GASTRO</span></div>
+        <div class="nav-group">
+            <a href="#menu" class="btn-nav">CARTA</a>
+            <a href="#info" class="btn-nav">NOSOTROS</a>
+            <button class="btn-fire-cta">RESERVAR AHORA</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">ESTRELLA MICHELIN 2026</span>
+            <h1>Sabor <br><span class="cyan-glow-text">Intergaláctico</span></h1>
+            <p>Donde la técnica molecular se encuentra con la luz de neón.</p>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <div class="section-header">
+            <h2 class="cyan-glow-text">MENÚ DE AUTOR</h2>
+            <p>Explore nuestra selección curada por el Chef Ejecutivo</p>
+        </div>
+
+        <div class="filter-group">
+            <button class="btn-food-filter active" data-filter="todos">TODO</button>
+            <button class="btn-food-filter" data-filter="mar">DEL MAR</button>
+            <button class="btn-food-filter" data-filter="tierra">DE LA TIERRA</button>
+            <button class="btn-food-filter" data-filter="huerto">DEL HUERTO</button>
+            <button class="btn-food-filter" data-filter="postres">POSTRES</button>
+        </div>
+
+        <div id="menu-grid" class="grid-display">
+            </div>
+    </section>
+
+    <section id="info" class="info-section">
+        <div class="info-container">
+            <div class="info-box">
+                <h3>FILOSOFÍA</h3>
+                <p>En NEON GASTRO, cada plato es un experimento cromático. Utilizamos nitrógeno líquido y luz UV para transformar ingredientes locales en experiencias de otro mundo.</p>
+            </div>
+            <div class="info-box border-cyan">
+                <h3>HORARIOS</h3>
+                <p>Martes a Sábado: 13:00 - 16:00 | 20:00 - 00:00</p>
+                <p>Domingo: 13:00 - 18:00</p>
+                <p>Lunes: Cerrado por Experimentación</p>
+            </div>
+            <div class="info-box">
+                <h3>UBICACIÓN</h3>
+                <p>Avenida de la Luz, 77. Sector Neón.</p>
+                <p>Madrid, España.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 NEON GASTRO - ALTA COCINA MOLECULAR</p>
+    </footer>
+
+    <script src="scrip.js"></script>
+</body>
+</html>
